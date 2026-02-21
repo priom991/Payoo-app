@@ -20,7 +20,7 @@ document.getElementById('login-btn').addEventListener('click',function(){
      if(contactNumber == "01972126320" && pin == "4625"){
         alert("Login successful");
 
-        window.location.replace("home.html")
+        window.location.assign("home.html");
      }
     
     
