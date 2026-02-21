@@ -16,10 +16,11 @@ document.getElementById('login-btn').addEventListener('click',function(){
     //match them
 
     // true::>>>alert> homepage
+
      if(contactNumber == "01972126320" && pin == "4625"){
         alert("Login successful");
 
-        window.location.replace("/home.html")
+        window.location.replace("home.html")
      }
     
     
